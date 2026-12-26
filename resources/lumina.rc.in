@@ -1,0 +1,10 @@
+// Windows executable icon for every Lumina-Artist binary.
+// Generated from logo/3.png -> resources/lumina.ico (see resources/README.md).
+// Configured by the top-level CMakeLists.txt; the path is absolute so the
+// resource compiler can find the icon from any target build directory.
+#define LUMINA_APP_ICON 101
+LUMINA_APP_ICON ICON "@LUMINA_APP_ICON_PATH@"
+
+// About-page logo (PNG), decoded at runtime by lumina_about_logo.cpp.
+#define LUMINA_ABOUT_LOGO 102
+LUMINA_ABOUT_LOGO RCDATA "@LUMINA_ABOUT_LOGO_PATH@"

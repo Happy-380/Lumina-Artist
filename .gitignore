@@ -1,0 +1,134 @@
+# ---------------------------------------------------------------------------
+# Lumina-Artist — local build / model / media artifacts
+#
+# The canonical model directory is Lumina-Artist-Bin/models/ (relative to the
+# repository root). The Lumina-Artist-Bin/ and Lumina-Artist-Bin/models/
+# directories themselves are not ignored, so model metadata stays visible to
+# Git. Model weight files are ignored by the patterns below and must never be
+# committed; see README.md for the expected layout.
+# ---------------------------------------------------------------------------
+
+# Build trees and generated binaries
+/build*/
+/cmake-build-*/
+/out/
+/install/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+*.ninja
+*.exe
+# The built executables in Lumina-Artist-Bin/ are distributed with the repo.
+!/Lumina-Artist-Bin/**/*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dSYM/
+*.res
+*.app
+
+# Model weights (raw and Lumina containers). These patterns apply everywhere,
+# including Lumina-Artist-Bin/models/; metadata such as adapters.txt and
+# lumina_manifest.txt is not matched and remains trackable.
+*.gguf
+*.ggml
+*.safetensors
+*.safetensors.index.json
+*.lumina
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.h5
+*.msgpack
+
+# Video renders, demo clips and video-project sources
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.avi
+*.wmv
+*.flv
+*.m4v
+*.mpeg
+*.mpg
+*.m2ts
+/.promo/
+*.aep
+*.aepx
+*.prproj
+*.kdenlive
+*.veg
+*.fcpxml
+*.blend
+*.blend1
+*.hyperframes
+*.hfproj
+*.drp
+
+# Generated images and test output
+/output*.png
+/out_*.png
+/res_*.png
+*.preview.png
+/coverage/
+.coverage
+htmlcov/
+
+# Python / tool caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+.pnpm-store/
+examples/server/frontend/dist/
+
+# IDE and editor state
+.vs/
+.vscode/
+.idea/
+.cache/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# Agent / local instructions
+.claude/
+.agents/
+.codex/
+.pi/
+
+# OS metadata and logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.temp
+*.bak

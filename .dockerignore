@@ -1,0 +1,11 @@
+build*/
+docs/
+test/
+
+.cache/
+*.swp
+models/
+**/models/
+Lumina-Artist-Bin/
+assets/
+wikis/

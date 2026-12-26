@@ -1,0 +1,25 @@
+# Lumina-Artist adapter metadata (tab-separated). Used by the desktop GUI and
+# the WebUI to auto-fill a prompt template / recommended settings when an
+# adapter is selected. Empty fields are ignored.
+# notes are bilingual so both Chinese and English UI users know what the adapter does.
+# stem	trigger	steps	cfg	sampler	note
+realistic-vision-lora					写实摄影 / Realistic photo
+anime-ghibli-lora	Studio Ghibli, StdGBRedmAF				吉卜力动画 / Ghibli anime
+anime-ghibli-iv-lora	ghibli style, anime				吉卜力 IV / Ghibli IV
+anime-shinkai-lora	shinkai style, anime				新海诚动画 / Shinkai anime
+style-pixel-art-lora	Pixel Art				像素画 / Pixel art
+style-coloring-book-lora	ColoringBookAF				涂色/线稿 / Coloring line art
+style-3d-render-lora	3D Render Style, 3DRenderAF				3D 渲染 / 3D render
+style-storybook-lora	KidsRedmAF				儿童绘本 / Storybook
+style-cute-cartoon-lora	CuteCartoonAF				可爱卡通 / Cute cartoon
+style-watercolor-lora	watercolor painting				水彩 / Watercolor
+style-sketch-lora	sketch, line drawing				素描/线稿 / Sketch
+style-monet-oil-lora	monet style, impressionism, oil painting				莫奈油画 / Monet oil
+style-retro-cgi-lora	retro CGI				复古 CGI / Retro CGI
+style-cyberpunk-lora	cyberpunk				赛博朋克 / Cyberpunk
+style-illusion-lora	illusion diffusion				视错觉 / Illusion
+accel-lcm-sd15-lora		4	1.0	lcm	LCM 加速 4步 / LCM fast 4-step
+accel-hyper-4step-lora		4	1.0	euler	Hyper 加速 4步 / Hyper fast 4-step
+accel-hyper-8step-lora		8	7.0	euler	Hyper 8步 / Hyper 8-step
+accel-lightning-sdxl-4step-lora		4	1.0	euler	SDXL Lightning 4步 / SDXL Lightning 4-step
+accel-lightning-sdxl-8step-lora		8	1.0	euler	SDXL Lightning 8步 / SDXL Lightning 8-step

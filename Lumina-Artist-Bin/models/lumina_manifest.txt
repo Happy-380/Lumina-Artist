@@ -1,0 +1,68 @@
+# Lumina lossless container manifest
+# Original model files were removed; every model in this directory is stored as `<name>.lumina`.
+# To verify or restore one:
+#   python scripts/lumina_unpack.py unpack Lumina-Artist-Bin/models/<name>.lumina <out>
+# then check SHA-256 against the `decompressed` value below (and rename to <name>).
+#
+# container_size  container_sha256                                                 decompressed_size  decompressed_sha256                                            name
+    62235099  4227005741cbc0b699760b19633398431818897a02aadbcccfa9551c5c979559      67061725  c830d067d54fc767b9543a8432f36d91bc2de313584e8bbfe4ac26a47339e899  RealESRGAN_x2.pth
+    62192434  885b6dd9d69e1e3a056c04e63c0294c36c02ac502a57282356289e237b6ef885      67040989  4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1  RealESRGAN_x4plus.pth
+   335998614  7524d702e377632d6045bcd26f7aebe6f4971dd602ce8a396bd7927de84ca458     393854592  bf56cf2657efb15e465d81402ed481d1e11c4677e4bcce1bc11fe71ad8506b79  accel-lightning-sdxl-4step-lora.safetensors
+   335169708  0fb608aa98a5ea0ac97ca1c9a0dba0d2b0f6afd7f5d0e01355c56228a78ad421     393854592  5aa30d94cdf7950a8b53a693682650ee061eddb128c5435a8f88defea73b2ac6  accel-lightning-sdxl-8step-lora.safetensors
+  1645593379  da1bad363aa94f868bebe564a315a7ed2ec1ce14efd85a7c61db7e2db4f4a204    1881241504  a51037fac577d133fe3b83a4a0c2a7605615786f07bdec397378143fe0361f32  stable-diffusion-v1-5-Q8_0.gguf
+  3472781600  013dda76449d34ae3a067ff780b78281380848d9ec544edfe3f127762d2be0b4    3940010720  4ab9818c9b3428eca96834c51fe294885608480991463f55bd9be53c822567c3  stable-diffusion-xl-base-1.0-Q4_0.gguf
+     4561857  0f72d6c332fd46eb7b50fddb2d43d422a8804230bfc7f2ea162ba8f4135a0ff6       4913399  02873377c3f4659cd9f9adb2f718dcb434ba4c7bba3af3ee7bb95cbdabe2d3cf  taesd_decoder.pth
+     8491206  604dfd1e38dc1f185bef0fd71615ad1902697d7b50c5f10d8fdde35fd521d119       9793260  05db0a484b55f6eec2a95d9cedc83af58f73319a98d38c71d1a028ae9ef973a9  taesd_decoder.safetensors
+     4536611  ef0602c5b74bc8e2df6581ea5f450aa5d28a38755b0f782a26ae331a972ce609       4912826  15bc6128f0ac51c673d3427216082ebfa62402ffc89763af74edfe259b32d49d  taesd_encoder.pth
+     4561441  685d7ec64c7011541859b3f93f6cc76e6ca4414945218b225cdf6652a6bce343       4913541  a3956b8a7a763f251c7357aad6375dacdb6d971121c73e97a3069fc33a94fe1e  taesdxl_decoder.pth
+     8496797  d01fa5b6caca3604d17973f797754dc3b4ae475993a456ef0d597ad82b8a4966       9793260  996bb3c48273a164223a78bef8a95873aac16ed5d97bcfd200c05fbd783a7c9e  taesdxl_decoder.safetensors
+     4539446  229ecea4de8d334c0c03fea81884bdb45f3ecf5ec2327c920f7fe105c93b1cfb       4912964  a5648de089aba6b641e505c0f132b2dc7ff70ab6070c31be5e624e807e711c5e  taesdxl_encoder.pth
+
+
+
+# total: 12 containers, 5949158192 -> 6782303372 bytes (87.72%), saved 794.5 MiB
+
+# ---------------------------------------------------------------------------
+# SD1.5 adapters (LoRA), stored as level-9 `.lumina` containers like the base
+# models (originals removed; restore with scripts/lumina_unpack.py). Format
+# matches the base table: container_size container_sha256 decompressed_size
+# decompressed_sha256 name.
+# total: 21 adapters, 1335616070 -> 1615820160 bytes (saved 267.2 MiB, 17.3%)
+     5702860 0f1c537ca4e6ec1b82c795f98661ae949c5937de474689738028cc07069d1e5e      6414480 d20bf6ce502515e9bcc4106c08c9f9d35aa6afac7e2b8c728c1ca39165eaae78  realistic-vision-lora.safetensors
+   116932038 cc48f7f0ab0e1b450f9ab4d83345622f7da066ec8d9ffc1746b97154e95c8df5    134621556 8f90d840e075ff588a58e22c6586e2ae9a6f7922996ee6649a7f01072333afe4  accel-lcm-sd15-lora.safetensors
+   229056256 e3b8d7a7cd78e99e23df74d7a69109c0d73028a47b6c740a8d7c6471535d97aa    269127064 c5dd058616461ed5053e2b14eec4dbe3fa0eea3b13688642f6d6c80ea2ba5958  accel-hyper-4step-lora.safetensors
+   228897414 6a5f9028955bcf3e459bfc5bd546796314fa9e2eeb937c1f06e51d0280a2c405    269127064 f6123d5b950d5250ab6c33600e27f4dcf71b3099ebf888685e01e9e8117ce482  accel-hyper-8step-lora.safetensors
+    27630602 fff601169d692a551c5b5dde358638785385de0912a320e0507b949d733494e0     37862512 68d65d611a1b7c7d0dcdb2262b23f752314f4032e77ba8772da0aeda8171d574  anime-ghibli-lora.safetensors
+    19663304 73e3598df91ab452992fa6e5155ea38bb7bef6ee1bd0da9ec7f2d4f621768ca6     27216848 b770d01002510180cd03b5f8c8199fdb41d924c51d4980fc86298d0e4cdf7953  style-pixel-art-lora.safetensors
+    54383701 34253e049031594c8adf8e650c285dae21cebc0971e6d40237d86dda8f62308c     75611488 5b4a4201f3b34f44bffa37e1252ef9c9968d5b1c956cfd62fc106fa88eb85d59  style-coloring-book-lora.safetensors
+    74864087 abaf272fc37da071bab4fa59951f768ea845f5618539a327702cca96f2393a8b    108613456 7b05fa150ec9283fd4dd34a77dcd12070176e7ea0e1128dc867cf72451ad2e91  style-3d-render-lora.safetensors
+    19775378 1e45f17ebcbb14cbccd8289c16aa5391f98bcaf3e8789b78a71837b0647c3243     27216856 e0b8c681232343707ad0f21e404310dd9b72958fa8eb09b438785582c25cf006  style-storybook-lora.safetensors
+    54312727 665c44a3f3458fed5c93cee03a67de726c4509dfee264db199ae170ed47471a7     75611488 fc17dbf746485c68b053a04de1e919d802dda14fc855f7b4c01d29cb62b47556  style-cute-cartoon-lora.safetensors
+    33161220 6c82d68c0232ecf9a32a2b41d2ee236e02a9bcd58b411fa7af68dd5b3c74cd2b     37863496 4347be541e804ef8549b56de5f43b002709b2add3f3ad65aaaafb5fceb43ac00  style-watercolor-lora.safetensors
+     2859900 13fbef471fbe088a1ebc7c5fd6cc0897ac3dc943bdc593e39d06de4d1f6878f8      3227336 2efed9c685dd2f7b1778af90158f3a0a7b7948734e42326099d14ca9f84e3c2f  style-sketch-lora.safetensors
+     1232559 3f0a5b47293f1af19225058497c6c0bd140a2549642a08f6476bf8fb962368f8      3225672 3d01f370e652d616b3856726964e499d4d5d6a990cca9e81c72776833cf52d48  anime-shinkai-lora.safetensors
+    11287768 4bb1a95a6feef04914560b23f8b0e3f9572bb959fe93aee1fe281fe7e3e101bd     12792952 b4777b6f12877e33032eee390e38e2be5d62845d93f6ad8b68cfed4122324c00  anime-ghibli-iv-lora.safetensors
+     8557827 04d72d8a6a6a99da5c2778fdd9939fefd39176fec746c9d9c17e2a34866ae6f8      9550384 ae044ac77145ceb12f3cb0ba5e7aa9df43f2aa5fbe65dca181a16bd3e5675471  style-monet-oil-lora.safetensors
+   131617012 25f0b7f6387f650dcfd2fe93d119f8d9be1a9ae9985abd15aad3cb38c0e82a2a    151111472 90c8b01ae2afaaa762595b7a30a4dbc05435e24970e162fbc4606c73899d5e31  style-retro-cgi-lora.safetensors
+   130398757 e80ee424bbc79d9a52de51d00f6796e6b4ebda69ea4f0143df98a0b0c83fa636    151114652 dd7621f5ee8c3d55f700523c2a6a923feb0a50b5027469df0fd1533a1d3ffa26  style-cyberpunk-lora.safetensors
+     4396140 85c21ebf8d08875630ba263b3389c2ef4905f1f4c9209914718e756aa1b6b71b      4902648 0f0ede105366fbb9dd5ce1923b130553ac87dcf0dfa9094e3550a007867d8065  style-illusion-lora.safetensors
+
+# Sources (HuggingFace, fetched via hf-mirror.com):
+#   realistic-vision-lora.safetensors  <-  FirstLast/RealisticVision-LoRA-lidrs-4
+#   accel-lcm-sd15-lora.safetensors  <-  latent-consistency/lcm-lora-sdv1-5
+#   accel-hyper-4step-lora.safetensors  <-  ByteDance/Hyper-SD
+#   accel-hyper-8step-lora.safetensors  <-  ByteDance/Hyper-SD
+#   anime-ghibli-lora.safetensors  <-  artificialguybr/studioghibli-redmond-1-5v
+#   style-pixel-art-lora.safetensors  <-  artificialguybr/pixelartredmond-1-5v
+#   style-coloring-book-lora.safetensors  <-  artificialguybr/coloringbook-redmond-1-5v
+#   style-3d-render-lora.safetensors  <-  artificialguybr/3d-redmond-1-5v
+#   style-storybook-lora.safetensors  <-  artificialguybr/storybookredmond-1-5
+#   style-cute-cartoon-lora.safetensors  <-  artificialguybr/cutecartoon-redmond-1-5v
+#   style-watercolor-lora.safetensors  <-  nestor2509/style-watercolor-lora
+#   style-sketch-lora.safetensors  <-  jordanhilado/sd-1-5-sketch-lora
+#   anime-shinkai-lora.safetensors  <-  KIMCAHLLIE/shinkai-style-lora
+#   anime-ghibli-iv-lora.safetensors  <-  osmr/stable-diffusion-v1-5-lora-iv-ghibli
+#   style-monet-oil-lora.safetensors  <-  J-YOON/lora-monet-sd1.5
+#   style-retro-cgi-lora.safetensors  <-  MagiMas/retrocgi_sd15_lora
+#   style-cyberpunk-lora.safetensors  <-  mnemic/CyberpunkWorld-SD1.5-LoRA
+#   style-illusion-lora.safetensors  <-  Norod78/SD15-IllusionDiffusionPattern-LoRA
